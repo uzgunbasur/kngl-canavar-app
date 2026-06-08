@@ -1,0 +1,147 @@
+{
+  "posts": [
+    {
+      "tweetId": "2064080156147298357",
+      "tweetUrl": "https://x.com/CANCEMOSSok/status/2064080156147298357",
+      "authorName": "CANCEMOSS",
+      "authorHandle": "@CANCEMOSSok",
+      "text": "SAKİN OL ERAYIM",
+      "mediaUrls": [
+        "https://pbs.twimg.com/media/HKUV8KcXIAAg684?format=png&name=240x240"
+      ],
+      "videoThumbnail": "",
+      "hasVideo": false,
+      "timestamp": "2026-06-08T20:20:32.000Z",
+      "flaggedWords": [
+        "eray"
+      ],
+      "status": "FLAGGED",
+      "selectedRule": "Yayınlardan alakasız gönderi paylaşmamanız rica olunur.",
+      "detectedAt": "2026-06-08T20:20:53.969Z"
+    },
+    {
+      "tweetId": "2064079628730298670",
+      "tweetUrl": "https://x.com/Flavor_edit/status/2064079628730298670",
+      "authorName": "AYBOBABAGANGSHİT",
+      "authorHandle": "@Flavor_edit",
+      "text": "Birazdan çatışmalı soygun dönücek şu şekil kitlendik izliyoruz Pov: ada123w , cengizhaan",
+      "mediaUrls": [
+        "https://pbs.twimg.com/media/HKUVWoIWAAAPBYR?format=png&name=360x360"
+      ],
+      "videoThumbnail": "",
+      "hasVideo": false,
+      "timestamp": "2026-06-08T20:18:26.000Z",
+      "flaggedWords": [
+        "mal"
+      ],
+      "status": "FLAGGED",
+      "selectedRule": "Yayınlardan alakasız gönderi paylaşmamanız rica olunur.",
+      "detectedAt": "2026-06-08T20:21:28.049Z"
+    },
+    {
+      "tweetId": "2064079104060555569",
+      "tweetUrl": "https://x.com/RayanHako/status/2064079104060555569",
+      "authorName": "Cherki",
+      "authorHandle": "@RayanHako",
+      "text": "Aynısı değilse piçiz piç",
+      "mediaUrls": [
+        "https://pbs.twimg.com/ext_tw_video_thumb/1971613492516974592/pu/img/StsfYpGgYbCcX1by.jpg"
+      ],
+      "videoThumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/1971613492516974592/pu/img/StsfYpGgYbCcX1by.jpg",
+      "hasVideo": true,
+      "timestamp": "2026-06-08T20:16:21.000Z",
+      "flaggedWords": [
+        "piç"
+      ],
+      "status": "FLAGGED",
+      "selectedRule": "Yayınlardan alakasız gönderi paylaşmamanız rica olunur.",
+      "detectedAt": "2026-06-08T20:23:44.207Z"
+    },
+    {
+      "tweetId": "2064079055528316983",
+      "tweetUrl": "https://x.com/Qylorix12/status/2064079055528316983",
+      "authorName": "Qylorix",
+      "authorHandle": "@Qylorix12",
+      "text": "Gun rp yi herkes yapar kendinize güveniyorsanız fall guys gelin",
+      "mediaUrls": [
+        "https://pbs.twimg.com/media/HKUU8DsXgAAzUj3?format=jpg&name=small"
+      ],
+      "videoThumbnail": "",
+      "hasVideo": false,
+      "timestamp": "2026-06-08T20:16:10.000Z",
+      "flaggedWords": [
+        "rp",
+        "kes"
+      ],
+      "status": "FLAGGED",
+      "selectedRule": "Yayınlardan alakasız gönderi paylaşmamanız rica olunur.",
+      "detectedAt": "2026-06-08T20:24:18.267Z"
+    },
+    {
+      "tweetId": "2064078960724459917",
+      "tweetUrl": "https://x.com/Ali_yorumzu/status/2064078960724459917",
+      "authorName": "Ali KNGL",
+      "authorHandle": "@Ali_yorumzu",
+      "text": "Eray  kızıb  bir anda ayaga durarken  o an biz",
+      "mediaUrls": [
+        "https://pbs.twimg.com/ext_tw_video_thumb/2064078940554018816/pu/img/vwfAhFzR_X33m4XR.jpg"
+      ],
+      "videoThumbnail": "https://pbs.twimg.com/ext_tw_video_thumb/2064078940554018816/pu/img/vwfAhFzR_X33m4XR.jpg",
+      "hasVideo": true,
+      "timestamp": "2026-06-08T20:15:47.000Z",
+      "flaggedWords": [
+        "eray"
+      ],
+      "status": "FLAGGED",
+      "selectedRule": "Yayınlardan alakasız gönderi paylaşmamanız rica olunur.",
+      "detectedAt": "2026-06-08T20:26:17.426Z"
+    }
+  ],
+  "logs": [
+    {
+      "timestamp": "2026-06-08T20:20:44.213Z",
+      "message": "Yerel Windows ortamı algılandı. Chrome kullanılıyor."
+    },
+    {
+      "timestamp": "2026-06-08T20:20:44.224Z",
+      "message": "Web tarayıcı motoru (Bulut Botu) başlatılıyor..."
+    },
+    {
+      "timestamp": "2026-06-08T20:20:44.799Z",
+      "message": "Oturum çerezleri aktarılıyor..."
+    },
+    {
+      "timestamp": "2026-06-08T20:20:44.804Z",
+      "message": "X Topluluk sayfası açılıyor (KNGL Social)..."
+    },
+    {
+      "timestamp": "2026-06-08T20:20:53.943Z",
+      "message": "Topluluk sayfası başarıyla yüklendi. Tarama başlatılıyor."
+    },
+    {
+      "timestamp": "2026-06-08T20:20:53.969Z",
+      "message": "Şüpheli Gönderi Yakalandı: @CANCEMOSSok -> \"SAKİN OL ERAYIM...\" [Kelimeler: eray]"
+    },
+    {
+      "timestamp": "2026-06-08T20:21:28.049Z",
+      "message": "Şüpheli Gönderi Yakalandı: @Flavor_edit -> \"Birazdan çatışmalı soygun dönücek şu şek...\" [Kelimeler: mal]"
+    },
+    {
+      "timestamp": "2026-06-08T20:23:44.207Z",
+      "message": "Şüpheli Gönderi Yakalandı: @RayanHako -> \"Aynısı değilse piçiz piç...\" [Kelimeler: piç]"
+    },
+    {
+      "timestamp": "2026-06-08T20:24:18.267Z",
+      "message": "Şüpheli Gönderi Yakalandı: @Qylorix12 -> \"Gun rp yi herkes yapar kendinize güveniy...\" [Kelimeler: rp, kes]"
+    },
+    {
+      "timestamp": "2026-06-08T20:26:17.426Z",
+      "message": "Şüpheli Gönderi Yakalandı: @Ali_yorumzu -> \"Eray  kızıb  bir anda ayaga durarken  o ...\" [Kelimeler: eray]"
+    }
+  ],
+  "moderators": [
+    "uzgunbasur",
+    "mod_kngl",
+    "mod_social"
+  ]
+}

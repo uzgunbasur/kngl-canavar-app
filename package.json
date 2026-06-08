@@ -1,0 +1,14 @@
+{
+  "name": "x-moderator-bot",
+  "version": "1.1.0",
+  "description": "KNGL Social X Community Moderation Bot and Cloud Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "postinstall": "node node_modules/puppeteer/install.mjs || echo 'Puppeteer install step skipped or succeeded'"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "puppeteer": "^22.6.0"
+  }
+}
